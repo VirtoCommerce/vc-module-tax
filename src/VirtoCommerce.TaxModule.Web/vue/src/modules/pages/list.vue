@@ -50,11 +50,9 @@
         always-visible
       >
         <template #body="{ data: m }">
-          <div class="tw-inline-flex">
-            <VcStatus :variant="m.isActive ? 'success' : 'info'">
-              {{ $t(m.isActive ? "TAX.ACTIVE" : "TAX.INACTIVE") }}
-            </VcStatus>
-          </div>
+          <VcStatus :variant="m.isActive ? 'success' : 'info'">
+            {{ $t(m.isActive ? "TAX.ACTIVE" : "TAX.INACTIVE") }}
+          </VcStatus>
         </template>
       </VcColumn>
     </VcDataTable>

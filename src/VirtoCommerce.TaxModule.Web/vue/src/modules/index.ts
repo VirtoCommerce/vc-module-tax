@@ -7,7 +7,7 @@ import StoreTaxProvidersWidget from "./widgets/StoreTaxProvidersWidget.vue";
 // The AngularJS module's tax providers widget on the store blade ("storeDetail")
 registerExternalWidget({
   id: "TaxStoreProviders",
-  title: "Tax providers",
+  title: "TAX.TITLE",
   component: markRaw(StoreTaxProvidersWidget),
   targetBlades: ["StoreDetails"],
   // not on a store that isn't saved yet
